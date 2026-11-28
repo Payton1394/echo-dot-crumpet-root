@@ -1,0 +1,21 @@
+# Device-specific or proprietary content: do not publish
+*.bin
+*.img
+*.raw
+*.dump
+*.state
+*.log
+*.pcap
+*.pcapng
+*.key
+*.pem
+*.p12
+*.pfx
+*.zip
+__pycache__/
+*.pyc
+venv/
+.venv/
+mtk-venv/
+NAND_BACKUP_*/
+CrumpetBackup/
